@@ -1,3 +1,7 @@
 app.asiroleaje.es {
     reverse_proxy web:5000
 }
+
+olas.asiroleaje.es {
+    respond "AsirMarea - Parte de olas: 1,5 m de mar de fondo" 200
+}
