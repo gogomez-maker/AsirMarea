@@ -1,0 +1,3 @@
+app.asiroleaje.es {
+    reverse_proxy web:5000
+}
